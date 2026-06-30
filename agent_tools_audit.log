@@ -1,0 +1,2 @@
+1782796810.2792463	launch	launch_application	allowed=False	args={'app_name': 'Google Chrome'}	result=Blocked launch of 'Google Chrome': not in allowed list (safe mode)
+1782796845.5144913	launch	launch_application	allowed=True	args={'app_name': 'notepad', 'exe': 'C:\\Windows\\system32\\notepad.EXE'}	result=(safe-mode) Would launch executable: C:\Windows\system32\notepad.EXE
